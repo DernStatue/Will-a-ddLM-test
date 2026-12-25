@@ -1,0 +1,21 @@
+.venv/
+.venv-cu126/
+__pycache__/
+*.pyc
+
+checkpoints/
+backups/
+*.pt
+
+*.log
+
+data/*_cache.json
+data/*.txt
+
+# Downloaded dialogue sources and root text corpora are generated artifacts.
+external_dialog_sources/
+chat.txt
+chat_expanded.txt
+corpus.txt
+overfit_sanity.txt
+sample_raw_sanity.txt
