@@ -84,7 +84,4 @@ You can also launch the local web interface:
 
 ## Upcoming layered approach
 
-The next experiment should keep the 6k word vocabulary, but compare curriculum-style stages: first stabilize
-prompt/reply boundaries and short responses, then add Blended Skill Talk conversations, and finally tune dropout,
-weight decay, and EOS timing. This should separate data quality issues from architecture and scheduling issues
-without changing checkpoint compatibility.
+The next planned version (`discrete_diffusion_layered.py`) will live alongside the baseline script and test a 2-stage layered (coarse-to-fine, non-autoregressive) approach: Stage 0 drafts the core content/skeleton, and Stage 1 fills in glue words while learning to repair ~12% random adjacent-word swaps in parallel. Both stages stay 100% non-autoregressive and keep the 6k word vocabulary and DailyDialog-only validation split for fair comparison against `discrete_diffusion.py`.
